@@ -5,7 +5,7 @@ export AWS_PAGER :=
 commands := help guide local-key login install up plan down reset seed status links kube-dashboard owner-key verify-email test-email deposits doctor test build dev clean up-configure down-configure
 .PHONY: $(commands) configure
 
-# "make up configure" must execute exactly one interactive deployment, even with -j.
+# "make up configure" must execute exactly one interactive deployment, even with -j
 ifneq ($(filter configure,$(MAKECMDGOALS)),)
 ifneq ($(words $(MAKECMDGOALS)),2)
 $(error Use make up configure or make down configure)
